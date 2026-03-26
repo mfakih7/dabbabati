@@ -1,12 +1,9 @@
 <x-app-layout>
     <x-slot name="header">
         <div class="flex items-end justify-between gap-4">
-            <div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">
-                    {{ __('Create Tank Post') }}
-                </h2>
-                <p class="mt-1 text-sm text-gray-600">{{ __('Add a title, a story, and an image. Keep it fun.') }}</p>
-            </div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">
+                Create a Dabbabati post 😎 Just for fun, memes, and chaos.
+            </h3>
             <a href="{{ route('posts.index') }}" class="hidden sm:inline-flex items-center px-3 py-2 rounded-xl bg-white border border-indigo-200 text-indigo-700 text-xs font-semibold uppercase tracking-widest shadow-sm hover:bg-indigo-50 transition">
                 {{ __('Back') }}
             </a>

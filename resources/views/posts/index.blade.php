@@ -5,7 +5,7 @@
                 <x-page-blurb-header />
             </div>
 
-            <div class="max-w-xl mx-auto mb-8">
+            <div class="max-w-xl mx-auto mb-8" style="padding: 20px;;">
                 <form method="GET" action="{{ route('posts.index') }}" class="flex items-center gap-2 bg-white/85 backdrop-blur border border-white/20 shadow-md rounded-full px-3 py-2">
                     <x-text-input name="q" class="w-full !rounded-full !border-0 !ring-0 focus:!ring-0" :value="request('q')" placeholder="Search…" />
                     <button type="submit" class="shrink-0 px-4 py-2 rounded-full bg-indigo-600 text-white text-xs font-semibold uppercase tracking-widest hover:bg-indigo-500">
